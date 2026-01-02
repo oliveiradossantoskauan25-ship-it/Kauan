@@ -1,0 +1,295 @@
+  <header style="position:relative; text-align:center; padding:40px 20px;">
+  <div style="position:absolute; top:20px; right:20px; cursor:pointer;" onclick="document.getElementById('menu-opcoes').style.display = document.getElementById('menu-opcoes').style.display === 'block' ? 'none' : 'block';">
+    <span style="font-size:26px; color:#fff;">⋮</span>
+  </div>
+
+  <div id="menu-opcoes" style="display:none; position:absolute; top:55px; right:20px; background:#1a1a1a; border-radius:10px; box-shadow:0 10px 30px rgba(0,0,0,0.4); min-width:180px; z-index:1000;">
+    <button style="width:100%; padding:12px; background:none; border:none; color:#fff; text-align:left; cursor:pointer;" onclick="document.getElementById('login-google').scrollIntoView({behavior:'smooth'}); document.getElementById('menu-opcoes').style.display='none';">
+      Entrar com Google
+    </button>
+  </div>
+  <h1 style="font-size:2.4rem;">Respira — Espaço de Apoio à Ansiedade</h1>
+  <p style="color:#aaa; max-width:700px; margin:15px auto 0; line-height:1.6;">Um espaço criado para ajudar você a entender a ansiedade, cuidar da mente e encontrar práticas simples para o dia a dia.</p>
+</header>
+
+    <section id="paywall">
+    <h2>Conteúdo Exclusivo</h2>
+    <p style="margin-top:15px; line-height:1.6; color:#ccc;">
+      Os conteúdos completos sobre ansiedade e outros problemas emocionais são exclusivos para assinantes. O acesso pago ajuda a manter o site ativo e a produzir materiais de qualidade.
+    </p>
+        <div style="margin-top:25px; padding:20px; background:#1a1a1a; border-radius:10px;">
+      <h3>Pagamento via Pix</h3>
+      <p style="color:#ccc; margin-top:10px;">Valor da assinatura mensal:</p>
+      <p style="font-size:1.5rem; margin-top:5px;"><strong>R$ 9,90</strong></p>
+      <hr style="margin:15px 0; border-color:#2a2a2a;" />
+      <p style="color:#ccc;">Chave Pix (Email):</p>
+      <p style="font-size:1.1rem; word-break:break-all;"><strong>oliveiradossantoskauan25@gmail.com</strong></p>
+      <p style="color:#999; margin-top:10px; font-size:0.9rem;">Após realizar o Pix, clique no botão abaixo.</p>
+            <button onclick="mostrarConfirmacao()" style="margin-top:15px; padding:12px 24px; border:none; border-radius:8px; background:#e50914; color:#fff; font-size:1rem; cursor:pointer;">Já paguei — Solicitar liberação</button>
+    </div>
+  </section>
+
+    <section id="login-google">
+    <h2>Acesso com conta Google</h2>
+    <p style="margin-top:15px; line-height:1.6; color:#ccc;">
+      Para garantir que seu acesso não seja perdido após o pagamento, o site utiliza login com conta Google.
+      Assim, seus dados de acesso e documentos ficam vinculados ao seu e-mail.
+    </p>
+    <button style="margin-top:20px; padding:12px 24px; border:none; border-radius:8px; background:#4285F4; color:#fff; font-size:1rem; cursor:pointer;">Entrar com Google</button>
+  </section>
+
+  <section id="conteudo" style="display:none;">
+    <h2>Acesso Liberado</h2>
+    <p style="margin-top:15px; line-height:1.6; color:#ccc;">Seu pagamento foi confirmado. Agora você tem acesso à área exclusiva com conteúdos para ajudar a cuidar da sua saúde mental.</p>
+    <a class="btn" href="#area-exclusiva" style="margin-top:20px;">Ir para área exclusiva</a>
+  </section>
+
+  <section id="area-exclusiva" style="display:none;">
+    <h2>Área Exclusiva — Exercícios para Ansiedade</h2>
+    <p style="margin-top:15px; line-height:1.6; color:#ccc;">Aqui estão práticas simples que podem ajudar no dia a dia. Elas não substituem acompanhamento profissional.</p>
+
+    <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:20px; margin-top:30px;">
+
+      <div style="background:#1a1a1a; border-radius:14px; padding:18px;">
+        <h3>Respiração 4-4-6</h3>
+        <p style="color:#bbb; margin-top:8px;">Inspire por 4 segundos, segure por 4 e expire lentamente por 6. Repita por 5 minutos.</p>
+      </div>
+
+      <div style="background:#1a1a1a; border-radius:14px; padding:18px;">
+        <h3>Aterramento 5-4-3-2-1</h3>
+        <p style="color:#bbb; margin-top:8px;">Observe 5 coisas que vê, 4 que toca, 3 que escuta, 2 cheiros e 1 gosto. Ajuda a reduzir crises.</p>
+      </div>
+
+      <div style="background:#1a1a1a; border-radius:14px; padding:18px;">
+        <h3>Alongamento consciente</h3>
+        <p style="color:#bbb; margin-top:8px;">Movimentos lentos de pescoço, ombros e costas focando na respiração.</p>
+      </div>
+
+      <div style="background:#1a1a1a; border-radius:14px; padding:18px;">
+        <h3>Rotina do sono</h3>
+        <p style="color:#bbb; margin-top:8px;">Dormir e acordar no mesmo horário ajuda a regular o corpo e reduzir ansiedade.</p>
+      </div>
+
+      <div style="background:#1a1a1a; border-radius:14px; padding:18px;">
+        <h3>Caminhada diária</h3>
+        <p style="color:#bbb; margin-top:8px;">Caminhar de 10 a 30 minutos ajuda a liberar tensão e melhorar o humor.</p>
+      </div>
+
+      <div style="background:#1a1a1a; border-radius:14px; padding:18px;">
+        <h3>Redução de cafeína</h3>
+        <p style="color:#bbb; margin-top:8px;">Diminuir café e energéticos pode reduzir palpitações e agitação.</p>
+      </div>
+
+      <div style="background:#1a1a1a; border-radius:14px; padding:18px;">
+        <h3>Organização do dia</h3>
+        <p style="color:#bbb; margin-top:8px;">Listar tarefas simples evita sobrecarga mental e sensação de descontrole.</p>
+      </div>
+
+      <div style="background:#1a1a1a; border-radius:14px; padding:18px;">
+        <h3>Contato social</h3>
+        <p style="color:#bbb; margin-top:8px;">Conversar com alguém de confiança reduz o isolamento emocional.</p>
+      </div>
+
+      <div style="background:#1a1a1a; border-radius:14px; padding:18px;">
+        <h3>Limite de redes sociais</h3>
+        <p style="color:#bbb; margin-top:8px;">Diminuir notícias negativas e comparações ajuda a acalmar a mente.</p>
+      </div>
+
+      <div style="background:#1a1a1a; border-radius:14px; padding:18px;">
+        <h3>Momentos de prazer</h3>
+        <p style="color:#bbb; margin-top:8px;">Ouvir música, desenhar ou fazer algo prazeroso ajuda no equilíbrio emocional.</p>
+      </div>
+
+    </div>
+
+      <div style="background:#1a1a1a; border-radius:14px; padding:18px;">
+        <h3>Aterramento 5‑4‑3‑2‑1</h3>
+        <p style="color:#bbb; margin-top:8px;">Observe 5 coisas que vê, 4 que toca, 3 que escuta, 2 cheiros e 1 gosto. Ajuda a reduzir crises.</p>
+      </div>
+
+      <div style="background:#1a1a1a; border-radius:14px; padding:18px;">
+        <h3>Alongamento consciente</h3>
+        <p style="color:#bbb; margin-top:8px;">Movimentos lentos de pescoço, ombros e costas focando na respiração.</p>
+      </div>
+
+      <div style="background:#1a1a1a; border-radius:14px; padding:18px;">
+        <h3>Rotina do sono</h3>
+        <p style="color:#bbb; margin-top:8px;">Dormir e acordar no mesmo horário ajuda a regular o corpo e reduzir ansiedade.</p>
+      </div>
+
+    </div>
+  </section>
+
+    <script>
+    function mostrarConfirmacao() {
+      alert('Pagamento enviado! Seu acesso será liberado APÓS a confirmação do Pix no CPF informado.');
+      document.getElementById('status').style.display = 'block';
+    }
+    function liberarConteudoManual() {
+      document.getElementById('paywall').style.display = 'none';
+      document.getElementById('conteudo').style.display = 'block';
+      document.getElementById('area-exclusiva').style.display = 'block';
+    }
+    function autenticarAdmin() {
+      var senha = document.getElementById('adminSenha').value;
+      var correta = 'kauan.oliveira.santos14@escola.pr.gov.br.santzz';
+      if (senha === correta) {
+        liberarConteudoManual();
+        document.getElementById('adminErro').style.display = 'none';
+      } else {
+        document.getElementById('adminErro').style.display = 'block';
+      }
+    }
+  </script>
+    <div id="status" style="display:none; max-width:900px; margin:20px auto; padding:20px; background:#121212; border-radius:10px; color:#ccc;">
+    <h3>Status do Pagamento</h3>
+    <p style="margin-top:10px;">⏳ Aguardando confirmação do Pix.</p>
+    <p style="margin-top:10px; font-size:0.9rem; color:#999;">O conteúdo do site será liberado após a confirmação do pagamento.</p>
+  </div>
+  </div>
+
+
+
+    <section>
+    <h2 style="margin-bottom:10px;">O que a ansiedade pode causar</h2>
+    <p style="color:#ccc; max-width:800px; line-height:1.6;">A ansiedade pode se manifestar de várias formas. Abaixo estão alguns impactos comuns, explicados de forma simples e acolhedora.</p>
+
+    <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(240px,1fr)); gap:20px; margin-top:30px;">
+
+      <div style="background:#1a1a1a; border-radius:14px; overflow:hidden;">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee" style="width:100%; height:160px; object-fit:cover;">
+        <div style="padding:15px;">
+          <h3>Impacto emocional</h3>
+          <p style="color:#bbb; font-size:0.95rem; margin-top:8px;">Medo excessivo, preocupação constante, irritabilidade e sensação de perda de controle.</p>
+        </div>
+      </div>
+
+      <div style="background:#1a1a1a; border-radius:14px; overflow:hidden;">
+        <img src="https://images.unsplash.com/photo-1520975916090-3105956dac38" style="width:100%; height:160px; object-fit:cover;">
+        <div style="padding:15px;">
+          <h3>Sintomas físicos</h3>
+          <p style="color:#bbb; font-size:0.95rem; margin-top:8px;">Coração acelerado, falta de ar, tensão muscular, dores de cabeça e cansaço.</p>
+        </div>
+      </div>
+
+      <div style="background:#1a1a1a; border-radius:14px; overflow:hidden;">
+        <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7" style="width:100%; height:160px; object-fit:cover;">
+        <div style="padding:15px;">
+          <h3>Vida social e rotina</h3>
+          <p style="color:#bbb; font-size:0.95rem; margin-top:8px;">Evitar lugares, dificuldade no trabalho, isolamento e queda na qualidade de vida.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+    <section id="funcionamento" style="max-width:900px; margin:40px auto; padding:20px; background:#121212; border-radius:14px;">
+  <h2>Disponibilidade do site</h2>
+  <p style="color:#ccc; margin-top:12px; line-height:1.6;">O site <strong>Respira — Espaço de Apoio à Ansiedade</strong> funciona <strong>24 horas por dia, 7 dias por semana</strong>. Após a confirmação do pagamento, o acesso ao conteúdo fica disponível a qualquer momento, de qualquer dispositivo com internet.</p>
+</section>
+
+<section id="extras" style="max-width:1100px; margin:60px auto; padding:20px;">
+  <h2>Recursos do site</h2>
+  <p style="color:#ccc; margin-top:10px;">Funcionalidades comuns de sites modernos para melhorar sua experiência.</p>
+
+  <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:20px; margin-top:25px;">
+    <div style="background:#1a1a1a; border-radius:12px; padding:16px;">
+      <h3>🔎 Busca de conteúdo</h3>
+      <input placeholder="Buscar exercícios, temas..." style="width:100%; margin-top:10px; padding:10px; border-radius:8px; border:1px solid #333; background:#121212; color:#fff;" />
+    </div>
+    <div style="background:#1a1a1a; border-radius:12px; padding:16px;">
+      <h3>⭐ Favoritos</h3>
+      <p style="color:#bbb; margin-top:8px;">Salve exercícios e hábitos para acessar depois.</p>
+    </div>
+    <div style="background:#1a1a1a; border-radius:12px; padding:16px;">
+      <h3>🕒 Histórico</h3>
+      <p style="color:#bbb; margin-top:8px;">Veja o que você já acessou recentemente.</p>
+    </div>
+    <div style="background:#1a1a1a; border-radius:12px; padding:16px;">
+      <h3>📝 Checklists</h3>
+      <p style="color:#bbb; margin-top:8px;">Marque tarefas diárias para cuidar da mente.</p>
+    </div>
+    <div style="background:#1a1a1a; border-radius:12px; padding:16px;">
+      <h3>🔔 Lembretes</h3>
+      <p style="color:#bbb; margin-top:8px;">Receba lembretes simples de autocuidado.</p>
+    </div>
+    <div style="background:#1a1a1a; border-radius:12px; padding:16px;">
+      <h3>🌗 Modo escuro</h3>
+      <p style="color:#bbb; margin-top:8px;">Visual confortável para os olhos.</p>
+    </div>
+    <div style="background:#1a1a1a; border-radius:12px; padding:16px;">
+      <h3>♿ Acessibilidade</h3>
+      <p style="color:#bbb; margin-top:8px;">Textos claros, contraste adequado e navegação simples.</p>
+    </div>
+    <div style="background:#1a1a1a; border-radius:12px; padding:16px;">
+      <h3>📄 Documentos</h3>
+      <p style="color:#bbb; margin-top:8px;">Materiais salvos na sua conta Google.</p>
+    </div>
+  </div>
+</section>
+
+<section id="faq" style="max-width:900px; margin:40px auto; padding:20px;">
+  <h2>Perguntas frequentes</h2>
+  <details style="margin-top:12px; background:#1a1a1a; padding:14px; border-radius:10px;"><summary>Como funciona o acesso pago?</summary><p style="color:#bbb; margin-top:8px;">Após o pagamento e confirmação, o acesso é liberado e vinculado ao seu Gmail.</p></details>
+  <details style="margin-top:12px; background:#1a1a1a; padding:14px; border-radius:10px;"><summary>Vou perder meu acesso?</summary><p style="color:#bbb; margin-top:8px;">Não. Basta entrar com o mesmo Gmail.</p></details>
+  <details style="margin-top:12px; background:#1a1a1a; padding:14px; border-radius:10px;"><summary>Isso substitui tratamento?</summary><p style="color:#bbb; margin-top:8px;">Não. O conteúdo é educativo e de apoio.</p></details>
+</section>
+
+<section id="conta" style="max-width:900px; margin:40px auto; padding:20px;">
+  <h2>Conta do usuário</h2>
+  <p style="color:#ccc; margin-top:10px;">Seu acesso fica vinculado ao Gmail usado no login.</p>
+  <div style="display:flex; gap:16px; align-items:center; margin-top:16px; background:#1a1a1a; padding:16px; border-radius:12px;">
+    <div style="width:56px; height:56px; border-radius:50%; background:#333; display:flex; align-items:center; justify-content:center; font-size:24px;">👤</div>
+    <div>
+      <p style="margin:0;">Perfil</p>
+      <p style="margin:4px 0 0; color:#aaa; font-size:0.9rem;">Foto e nome do Google (após login)</p>
+    </div>
+  </div>
+</section>
+
+<section id="planos" style="max-width:900px; margin:40px auto; padding:20px;">
+  <h2>Planos</h2>
+  <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:20px; margin-top:20px;">
+    <div style="background:#1a1a1a; border-radius:14px; padding:18px;">
+      <h3>Mensal</h3>
+      <p style="color:#bbb; margin-top:8px;">Acesso completo por 30 dias.</p>
+      <p style="font-size:1.4rem; margin-top:10px;"><strong>R$ 9,90</strong></p>
+    </div>
+    <div style="background:#1a1a1a; border-radius:14px; padding:18px;">
+      <h3>Anual</h3>
+      <p style="color:#bbb; margin-top:8px;">Economia para uso contínuo.</p>
+      <p style="font-size:1.4rem; margin-top:10px;"><strong>R$ 99,00</strong></p>
+    </div>
+  </div>
+</section>
+
+<section id="progresso" style="max-width:900px; margin:40px auto; padding:20px;">
+  <h2>Progresso</h2>
+  <p style="color:#ccc; margin-top:10px;">Acompanhe sua rotina e constância.</p>
+  <div style="background:#1a1a1a; border-radius:14px; padding:18px; margin-top:16px;">
+    <p style="color:#bbb;">Check-ins semanais</p>
+    <div style="height:10px; background:#333; border-radius:10px; overflow:hidden; margin-top:10px;">
+      <div style="width:40%; height:100%; background:#4CAF50;"></div>
+    </div>
+  </div>
+</section>
+
+<section id="pwa" style="max-width:900px; margin:40px auto; padding:20px;">
+  <h2>Instalar no celular</h2>
+  <p style="color:#ccc; margin-top:10px;">Use como app no seu telefone para acesso rápido.</p>
+  <button style="margin-top:14px; padding:12px 24px; border:none; border-radius:8px; background:#2ecc71; color:#000; font-size:1rem; cursor:pointer;">Instalar aplicativo</button>
+</section>
+
+<section id="contato" style="max-width:900px; margin:40px auto; padding:20px;">
+  <h2>Contato</h2>
+  <p style="color:#ccc; margin-top:10px;">Dúvidas ou suporte:</p>
+  <p style="color:#bbb; margin-top:6px;">Email: <strong>oliveiradossantoskauan25@gmail.com</strong></p>
+</section>
+
+<footer>
+    <p>© 2026 - Todos os direitos reservados</p>
+    <p style="font-size:0.8rem; color:#666; margin-top:5px;">Área administrativa restrita — apenas o proprietário pode editar este site.</p>
+  </footer>
+
+</body>
+</html>
